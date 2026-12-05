@@ -1,0 +1,10 @@
+cff-version: 1.2.0
+title: "4D D4 Lattice Yang-Mills Cycle #24: First 100%-Zero-Empirical-Margin Direct Strictly OS-RP All-n Existence (m=72), Unpinned OS-RP m_min=8 (6.05e-9), 100%-Direct D4_Qsym >1e-5, SU(16)>DK, All-N C0=2.358, BBG SU(3) 0.590, and SchurOa4 Sweep"
+message: "If you use these machine-verified certificates or results, please cite this repository."
+type: software
+authors:
+  - family-names: Eriksson
+    given-names: Lluis
+date-released: "2026-12-05"
+license: MIT
+repository-code: "https://github.com/lluiseriksson/ym-d4-first-zero-margin-osrp-m72-direct-1e5-su16dk-c02358-bbg0590-schuroa4"
